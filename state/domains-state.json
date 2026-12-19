@@ -1,3 +1,14 @@
 {
-  "domains": {}
+  "domains": {
+    "881106.cc.cd": {
+      "expires_at": "2027-12-19 18:58",
+      "renew_before_days": 175,
+      "source": "api:expires_at"
+    },
+    "881106.ccwu.cc": {
+      "expires_at": "2036-12-19 19:13",
+      "renew_before_days": 175,
+      "source": "api:expires_at"
+    }
+  }
 }
